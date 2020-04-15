@@ -1,5 +1,3 @@
-# Registration And Login
-
 ## Quick Jump
  * [Registration](#Registration)
  * [Login](#Login)
